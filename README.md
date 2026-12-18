@@ -4,7 +4,7 @@
 
 
 ![image alt](https://github.com/WetClamz/WetClamz/blob/253a8f9e186390620960705e7176bb7805e705fc/Untitled127.png)
-
+![image alt](https://github.com/WetClamz/WetClamz/blob/36d586105027755a0237180f8eaebad600c6cc29/IMG_0953.gif)
 - _____________^~+-+^_________________
 - 
 - 😄 Pronouns:she / her 
