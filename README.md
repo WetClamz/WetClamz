@@ -5,7 +5,7 @@
 
 Here are some ideas to get you started:
 
-
+![Alt text describing the image](images/your-image.png)
 
 - 🔭 I’m currently working on ...
 - 
