@@ -1,5 +1,5 @@
 ## -+~𝙹𝚄𝚂𝚃 𝙱𝙴 𝙲𝙾𝙼𝙿𝙴𝚃𝙴𝙽𝚃 -+~ 
- --> hi >:p
+ --> hi >:p drawing is by me i didnt post this on my Ibis page but it is my actually art :0
 
 
 
