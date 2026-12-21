@@ -7,5 +7,5 @@
 ![image alt](https://github.com/WetClamz/WetClamz/blob/36d586105027755a0237180f8eaebad600c6cc29/IMG_0953.gif)
 - _____________^~+-+^_________________
 - 
-- 😄 Pronouns:she / her 
+- 😄 Pronouns:he/him
   - if interested look at my ibis paint account I luv drawing:3 (https://ibispaint.com/artist4/2629580578348363/?type=illust&sort=new)
