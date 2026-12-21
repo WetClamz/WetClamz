@@ -1,6 +1,6 @@
 ## -+~𝙹𝚄𝚂𝚃 𝙱𝙴 𝙲𝙾𝙼𝙿𝙴𝚃𝙴𝙽𝚃 -+~ 
- --> hi >:p drawing is by me i didnt post this on my Ibis page but it is my actually art :0
-
+ --> To clarify. . . I need to code my own GitHub readme?
+—-> "Wait, you want to be zapped? Well, if you say so!" (quote in bfb 4)
 
 
 ![image alt](https://github.com/WetClamz/WetClamz/blob/253a8f9e186390620960705e7176bb7805e705fc/Untitled127.png)
