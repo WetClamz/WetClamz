@@ -4,7 +4,7 @@
 
 
 ![image alt](https://github.com/WetClamz/WetClamz/blob/e8f4073f984d11740fd660193d708fbedebca337/IMG_0957.webp)
-- _____________^~+-+^_________________
+- GRR!?
 - 
 -  Pronouns:he/him
   - ShatterThunder  (W2 ship)
